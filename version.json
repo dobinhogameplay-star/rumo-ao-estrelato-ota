@@ -1,0 +1,327 @@
+{
+  "version": "1.2",
+  "build": 2,
+  "notes": "Coletiva de imprensa animada, escudos de todos os clubes argentinos e confirmação ao excluir carreira.",
+  "files": [
+    {
+      "path": "app.js",
+      "sha256": "5668dd700c3154e4e7db504269a05fa9cffac595058ad5f6d18321ce89633572",
+      "size": 605282
+    },
+    {
+      "path": "index.html",
+      "sha256": "61103f37078482329c19b9b6f625d1d40abafcd1fa0e0111afb26f4f4dbc7c9d",
+      "size": 998
+    },
+    {
+      "path": "offline-bridge.js",
+      "sha256": "aabf8dc3604abf7953f5c07718934ea7be5242d19f585c52508369bebabb24e7",
+      "size": 13884
+    },
+    {
+      "path": "style.css",
+      "sha256": "da0ab57455f90374293f562047110c0b5e5d08d9d0c18124dcb0862a96968c6b",
+      "size": 41374
+    },
+    {
+      "path": "crests/crest_00.webp",
+      "sha256": "5ecb2c7426f6b811f56bb28f93185818be2c1d449d73c09aeeb3d01f0f947f5e",
+      "size": 6564
+    },
+    {
+      "path": "crests/crest_01.webp",
+      "sha256": "7058e39bb54b96d334f4350ca20746c355f31af897dbd16573d9e842b8b058b8",
+      "size": 19906
+    },
+    {
+      "path": "crests/crest_02.webp",
+      "sha256": "8ae4e7e20ce14d122e6f7d1091acb21c994f03b2959b257e20ac4f48979a1eea",
+      "size": 21054
+    },
+    {
+      "path": "crests/crest_03.webp",
+      "sha256": "9008ea8049a5b95217fac1bca0765b3020144c09990de6aa7db455bffe3da03c",
+      "size": 4022
+    },
+    {
+      "path": "crests/crest_04.webp",
+      "sha256": "13c5af5d12369eb48b31dbec200ac0c141432a508a194502441c0cbdb8c5c7c1",
+      "size": 10428
+    },
+    {
+      "path": "crests/crest_05.webp",
+      "sha256": "7bb312cbd700a3be9c562aa9de4e399aa39ddccc1857cecd38f267aa500a15f5",
+      "size": 6816
+    },
+    {
+      "path": "crests/crest_06.webp",
+      "sha256": "b34ac4c08e85ddd55fe8854fece963a331af8cf410724ab7dfa64d7fde776bc2",
+      "size": 11470
+    },
+    {
+      "path": "crests/crest_07.webp",
+      "sha256": "28a5fa71494e1750854f140cfe4f4c5d0517dcaf3ea9354e343468742a33951d",
+      "size": 4540
+    },
+    {
+      "path": "crests/crest_08.webp",
+      "sha256": "1b6e9566b196cd90775f3f73632f6eeab4b0ce00a2574b5b95be1e9fb83d00e4",
+      "size": 15036
+    },
+    {
+      "path": "crests/crest_09.webp",
+      "sha256": "d915f68fc04b8cbef097c55e9d08147e33ae4baeed1b2a814d12e0303856a399",
+      "size": 9762
+    },
+    {
+      "path": "crests/crest_10.webp",
+      "sha256": "8782a48adeb3f0029b3ec8c546f32455503465293d4b5712566e25a0654116dd",
+      "size": 9672
+    },
+    {
+      "path": "crests/crest_11.webp",
+      "sha256": "f55a18058cd08f83f2a7cd6699c31fddd0683d2d08aa118efa4b46b1f66d4bcb",
+      "size": 13108
+    },
+    {
+      "path": "crests/crest_12.webp",
+      "sha256": "062a7158b31e95122be3fca9f8a24e0448d8ce744712d5333d8954bdecdb2930",
+      "size": 22244
+    },
+    {
+      "path": "crests/crest_13.webp",
+      "sha256": "1345d7e9bc286c3408e1afd3ff0eb5eca3b3bd76106b2392899614b5a931141e",
+      "size": 7692
+    },
+    {
+      "path": "crests/crest_14.webp",
+      "sha256": "292e9d24f174c7f1fa08bbe872e3a0977f64f3a5836d8c59b39cf229a8cd0556",
+      "size": 11672
+    },
+    {
+      "path": "crests/crest_15.webp",
+      "sha256": "d21d4d558d4288e8e5db270e22d5ad8170bd7a37c2544bee9d4d81207de29fd4",
+      "size": 19724
+    },
+    {
+      "path": "crests/crest_16.webp",
+      "sha256": "7acb3c1fcb82e94440d79355b008b9413dc351d86937e7b97c793739a5d28d69",
+      "size": 11906
+    },
+    {
+      "path": "crests/crest_17.webp",
+      "sha256": "c8376d541a0fb8d1ffc92511db81973977d0e3d95faf070c57f5cbf16abd4639",
+      "size": 12328
+    },
+    {
+      "path": "crests/crest_18.webp",
+      "sha256": "213d14eda5260511625ea43f69c63bff1e89c5ad5b4b383c3ad4030ac843aff3",
+      "size": 15720
+    },
+    {
+      "path": "crests/crest_19.webp",
+      "sha256": "4f92c5de518e5d4c0571a45fe8dc25fc430728c57482746808c3a45ddf59aea8",
+      "size": 22622
+    },
+    {
+      "path": "crests/crest_20.webp",
+      "sha256": "14f241fac9c6634ba6903b5ccb826b927960e608ccc1c416605920148d0ace52",
+      "size": 10118
+    },
+    {
+      "path": "crests/crest_21.webp",
+      "sha256": "0cab74f60d130aa18038bbc5ee5afaadb5361c53d47869940eb20cfbd8b4509e",
+      "size": 15754
+    },
+    {
+      "path": "crests/crest_22.webp",
+      "sha256": "55f5cbe47957b3d7b274822d55cec592f9179233838cc7d6e077470b0f281494",
+      "size": 12338
+    },
+    {
+      "path": "crests/crest_23.webp",
+      "sha256": "1621ccda35c59cb22191b5ac26ca3388acb896454edbc5cd6b740c5172f3d392",
+      "size": 11202
+    },
+    {
+      "path": "crests/crest_24.webp",
+      "sha256": "cab7f2feb97fcc9d42cf0eea96e4d201ad259c368b4020c0383457f932e1c9f7",
+      "size": 19354
+    },
+    {
+      "path": "crests/crest_25.webp",
+      "sha256": "66581642570b761e7ea2ed6f15a0bad315a3c8255e650a2db73f70144a7f1eca",
+      "size": 13756
+    },
+    {
+      "path": "crests/crest_26.webp",
+      "sha256": "dfd59f483fcfe0cb2c613e1f8447319c341ebc826e548424fcb94563d27128d1",
+      "size": 7710
+    },
+    {
+      "path": "crests/crest_27.webp",
+      "sha256": "d5104eeb2700ec5d56c8b0fe4b62dd0cd733c7ae72895f9141386e1787cbc19d",
+      "size": 11540
+    },
+    {
+      "path": "crests/crest_28.webp",
+      "sha256": "53dbcabbded25788f7d534a2448286a26d572ed17e0dc24895e0d10ea96277f8",
+      "size": 17678
+    },
+    {
+      "path": "crests/crest_29.webp",
+      "sha256": "f561635f0d167a779124bd44ff0e194ff48f6b03233d9700e1c5f2f3a5d12089",
+      "size": 14748
+    },
+    {
+      "path": "crests/crest_30.webp",
+      "sha256": "aa20ec6a23534bae352f3398e92ba62fcde78d9b8e12f27a6e3c4e74b51b136a",
+      "size": 15954
+    },
+    {
+      "path": "crests/crest_31.webp",
+      "sha256": "3b28cb5cbdabab32e023e8dbaba854da8fddd70da7258c2c1769c91876a7f29e",
+      "size": 11828
+    },
+    {
+      "path": "crests/crest_32.webp",
+      "sha256": "094b7339a0250dbbdb926ce542b1f870f3e96f94bf8db52a8dd61b7c4550cfcc",
+      "size": 11778
+    },
+    {
+      "path": "crests/crest_33.webp",
+      "sha256": "d7513d77113657a4c3c844e3b2263d264467fb88d7a97dde746e5aedbf7873fb",
+      "size": 17456
+    },
+    {
+      "path": "crests/crest_34.webp",
+      "sha256": "1ddc172574cb17d2b6ef9c64080b2a5b01104f7ccacb9a5b5e0ab10fa0dbd901",
+      "size": 6970
+    },
+    {
+      "path": "crests/crest_35.webp",
+      "sha256": "81872f43352fcd25c8a4c72061c211f259e00fb43f5eef2b46599e85fed054f0",
+      "size": 9980
+    },
+    {
+      "path": "crests/crest_36.webp",
+      "sha256": "4eefddad74767bde488e6df0e2d784fcd594ecd65996e0bca9609a344c474306",
+      "size": 10968
+    },
+    {
+      "path": "crests/crest_37.webp",
+      "sha256": "481fce172e5c8ebdcfb08725bc6ad87142121fe6e18ffa4a2751e4285da2edb1",
+      "size": 16688
+    },
+    {
+      "path": "crests/crest_38.webp",
+      "sha256": "9850e8aa7c5c94f249e0e3267f0c3f72110556ee07837318e573a2856a16fb6a",
+      "size": 9770
+    },
+    {
+      "path": "crests/crest_39.webp",
+      "sha256": "0d3525aaeecca9c2bc690cd5a38a0c722266fc6c00994622780d193d5803ad7a",
+      "size": 10408
+    },
+    {
+      "path": "crests/crest_40.webp",
+      "sha256": "d5aec3fcaccfbe895bb8771b0e44251c4df52e34dedcc28104cec218c406d03e",
+      "size": 13922
+    },
+    {
+      "path": "crests/crest_41.webp",
+      "sha256": "79b8580053b439546c4d11f055137ba3d02b7d0120054d9f4a09946c1689eb4a",
+      "size": 9878
+    },
+    {
+      "path": "crests/crest_42.webp",
+      "sha256": "5f23f1f9d6c4cd9c58cfedeb07e2ff5c8d80621b1b61386b5444c0e7cc61ed92",
+      "size": 15688
+    },
+    {
+      "path": "crests/crest_43.webp",
+      "sha256": "59d35877c7b77bb6ec17aa330194d15349b7a1c5b0cccafbe82b3eedbeaf537f",
+      "size": 12788
+    },
+    {
+      "path": "crests/crest_44.webp",
+      "sha256": "015bb7464dad40bf1192110e95d55979fc6c236473ab59685ff73006c581ded2",
+      "size": 20038
+    },
+    {
+      "path": "crests/crest_45.webp",
+      "sha256": "dbe9d989dc51cde30d61025842f1507501e55cfffe45cbdbdcc5b4bf07193667",
+      "size": 8368
+    },
+    {
+      "path": "crests/crest_46.webp",
+      "sha256": "dbff9460ab31fe05d8f76eb83b28e2691df4af901c9d17b928c2074708632ccb",
+      "size": 11422
+    },
+    {
+      "path": "crests/crest_47.webp",
+      "sha256": "7008ed65a7a43105d0868b6d9cbd5c47843a94780837c8df6320fcce35bea836",
+      "size": 14306
+    },
+    {
+      "path": "crests/crest_48.webp",
+      "sha256": "a6b21b8a35226aa0f00a30d4ccff6e7c66714e6539de4c26386872694c0761a5",
+      "size": 6904
+    },
+    {
+      "path": "crests/crest_49.webp",
+      "sha256": "c41d10ad7b4b47750e4565907c4e35bcb066ba8a0ee057f39549544e62acf913",
+      "size": 10862
+    },
+    {
+      "path": "crests/crest_50.webp",
+      "sha256": "3ae2113ab8eef19b5c9a2c3fcbbca146f2336037b5221530a15dcfc10e9424bc",
+      "size": 14926
+    },
+    {
+      "path": "crests/crest_51.webp",
+      "sha256": "31a953f4f90c1f8226d223fa17d8804f741a57f93df01a20241dce1fc39bec99",
+      "size": 15128
+    },
+    {
+      "path": "crests/crest_52.webp",
+      "sha256": "e0ee600f196f342e9ed2ab59f9dd7ce7b42ebb768ec26ffe230a35ea2d82dea4",
+      "size": 12826
+    },
+    {
+      "path": "crests/crest_53.webp",
+      "sha256": "abe53a193d535e22a910a6166775d8b589db0da17c649b598997d2a97fdfabcb",
+      "size": 9710
+    },
+    {
+      "path": "crests/crest_54.webp",
+      "sha256": "87d4ba6632e1f7e9dda0f851ed9b970f08a6a1beb2d5edeb6408c004b6e0d453",
+      "size": 16068
+    },
+    {
+      "path": "crests/crest_55.webp",
+      "sha256": "aab22dfda7074f14322af2914a08d17b523403ee1248e1d9966f563e94eca3c0",
+      "size": 12410
+    },
+    {
+      "path": "crests/crest_56.webp",
+      "sha256": "1b276dbcada4fe55d6aab82e588e79ae6f0dfb5dcb6c43434c7cde2ccd8ce37a",
+      "size": 9684
+    },
+    {
+      "path": "crests/crest_57.webp",
+      "sha256": "129ae4ab01294bf018576cd45956d020e6e430a11fcaa350115d6111ff4990e6",
+      "size": 18204
+    },
+    {
+      "path": "crests/crest_58.webp",
+      "sha256": "543fa6cf4baebd340b14f46971389a8b50997d95fab761563563936414e3f17f",
+      "size": 13036
+    },
+    {
+      "path": "crests/crest_59.webp",
+      "sha256": "86f2dd8113002f04ecfac46c0cc4616fbde74f416db71986ddef20eab4038f58",
+      "size": 15242
+    }
+  ]
+}
